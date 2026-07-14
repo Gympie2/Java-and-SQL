@@ -1,4 +1,4 @@
-package NewPracticeEnvironment.Iteration;
+package NewPracticeEnvironment.Recursion;
 
 public class RecursionAdditionPractice {
     public static void main(String[] args) {
