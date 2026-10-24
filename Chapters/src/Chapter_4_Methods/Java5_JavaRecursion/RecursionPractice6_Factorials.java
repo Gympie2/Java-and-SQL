@@ -17,7 +17,7 @@ public class RecursionPractice6_Factorials {
     }
 }
 
-//here it's simply return 5 * (4 * (3 * (2 * factorial(1))));
+//here it simply returns 5 * (4 * (3 * (2 * factorial(1))));
 //then it goes backwards:
 //factorial(1) = 1
 //factorial(2) = 2 * 1 = 2
@@ -25,4 +25,4 @@ public class RecursionPractice6_Factorials {
 //factorial(4) = 4 * 6 = 24
 //factorial(5) = 5 * 24 = 120
 
-//or simply put, it's just until the number reaches the specified limit, in our case 1, meaning it does factorials until it reaches 1 (5 x 4 x 3 x 2 x 1)
+//or simply put, it's just until the number reaches the specified limit, in our case 1, meaning it does factorials until it reaches 1, hence (5 x 4 x 3 x 2 x 1)

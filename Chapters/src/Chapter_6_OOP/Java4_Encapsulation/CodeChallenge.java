@@ -4,6 +4,7 @@ public class CodeChallenge {
 
     static class personConfidential {
         private String firstName;
+        private int Age;
 
         public String getFirstName() {
             return firstName;

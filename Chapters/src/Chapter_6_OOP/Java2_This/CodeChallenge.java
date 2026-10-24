@@ -22,9 +22,11 @@ public class CodeChallenge {
 
         CodeChallenge car1 = new CodeChallenge("Mustang");
         CodeChallenge car2 = new CodeChallenge(1964, "Corvette");
+        CodeChallenge car3 = new CodeChallenge(2017, "BMW");
 
 
         car1.printInfo();
         car2.printInfo();
+        car3.printInfo();
     }
 }
