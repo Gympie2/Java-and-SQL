@@ -1,6 +1,6 @@
 package Chapter_6_OOP.Java5_PackagesAndAPI;
 import java.util.Scanner;
-//this is how it would look like
+//this is what it would look like
 
 class Main {
     public static void main(String[] args) {
