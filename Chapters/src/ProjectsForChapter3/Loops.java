@@ -8,11 +8,17 @@ public class Loops {
         int userClearance = 3;
         int adminClearance = 5;
 
-        if (userClearance >= adminClearance) {
-            System.out.println("Access granted\n");
-        } else {
-            System.out.println("Access denied to higher commands\n");
-        }
+//        if (userClearance >= adminClearance) {
+//            System.out.println("Access granted\n");
+//        } else {
+//            System.out.println("Access denied to higher commands\n");
+//        }
+
+        //ternary operator:
+        String values = (userClearance >= adminClearance)
+                ? "Access granted\n"
+                : "Access denied to higher commands\n";
+                System.out.println(values);
 
         while (userClearance >= adminClearance) {
             System.out.println("Access granted");
