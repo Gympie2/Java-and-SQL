@@ -1,4 +1,4 @@
-package Chapter_4_Methods.Java1_Methods.Chapter1_Methods;
+package Chapter_4_Methods.Java1_Methods;
 
 public class CodeChallenge {
     static void myMethod() {
