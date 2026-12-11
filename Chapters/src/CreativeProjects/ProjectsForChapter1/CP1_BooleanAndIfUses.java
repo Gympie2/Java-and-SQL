@@ -1,4 +1,4 @@
-package CreativeProjects;
+package CreativeProjects.ProjectsForChapter1;
 
 public class CP1_BooleanAndIfUses {
         public static void main(String[] args) {

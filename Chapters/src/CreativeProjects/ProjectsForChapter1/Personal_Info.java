@@ -1,4 +1,4 @@
-package ProjectsForChapter1;
+package CreativeProjects.ProjectsForChapter1;
 
 public class Personal_Info {
         public static void main(String[] args) {

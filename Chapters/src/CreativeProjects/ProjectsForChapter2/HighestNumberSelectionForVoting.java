@@ -1,4 +1,4 @@
-package ProjectsForChapter2;
+package CreativeProjects.ProjectsForChapter2;
 
 public class HighestNumberSelectionForVoting {
     public static void main(String[] args) {

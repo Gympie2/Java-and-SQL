@@ -1,6 +1,4 @@
-package ProjectsForChapter3;
-import java.util.Arrays;
-import java.util.Scanner;
+package CreativeProjects.ProjectsForChapter3;
 
 public class MultipleArrays {
     public static void main(String[] args) {

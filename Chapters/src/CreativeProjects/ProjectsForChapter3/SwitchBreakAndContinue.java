@@ -1,4 +1,4 @@
-package ProjectsForChapter3;
+package CreativeProjects.ProjectsForChapter3;
 
 public class SwitchBreakAndContinue {
     public static void main(String[] args) {
