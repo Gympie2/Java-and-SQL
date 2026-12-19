@@ -12,6 +12,8 @@ public class ExceptionAttempt {
         } else {
             int choice = inputSomething.nextInt();
             System.out.println("You chose " + choice);
+
+
         }
     }
 }
